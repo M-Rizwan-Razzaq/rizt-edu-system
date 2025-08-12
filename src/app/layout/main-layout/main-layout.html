@@ -1,0 +1,46 @@
+<!-- @if(true) {
+<div class="flex justify-center items-center h-screen">
+  <h1 class="text-2xl font-bold">Please log in to access this page.</h1>
+</div>
+} @else {
+<nav class="bg-white shadow-md p-4">
+  <div class="container mx-auto flex justify-between items-center">
+    <div class="flex items-center">
+      <img class="w-10 h-10 rounded-lg" src="/logo.jpeg" alt="Logo" />
+      <h1 class="text-xl font-bold ml-2">Rizt EduTrack</h1>
+    </div>
+    <ul class="flex space-x-4">
+      <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+      <li><a routerLink="/about" routerLinkActive="active">About</a></li>
+      <li><a routerLink="/service" routerLinkActive="active">Service</a></li>
+      <li><a routerLink="/context" routerLinkActive="active">Gallery</a></li>
+    </ul>
+    <div class="flex space-x-4">
+      <a
+        routerLink="/login"
+        class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+        >Login</a
+      >
+      <a
+        routerLink="/register"
+        class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700"
+        >Sign Up</a
+      >
+    </div>
+  </div>
+</nav>
+} -->
+
+
+<app-header></app-header>
+<div class="flex">
+  <div class="w-1/5 bg-gray-100">
+    <app-sidebar></app-sidebar>
+  </div>
+  <div class="w-4/5 ">
+    <router-outlet></router-outlet>
+  </div>
+</div>
+<app-footer></app-footer>
+
+

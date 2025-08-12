@@ -1,0 +1,47 @@
+@if (userData) {
+<div class="max-w-2xl mx-auto mt-px">
+  <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+    <div class="bg-[#1E2939] text-white px-6 py-4">
+      <h3 class="text-xl font-semibold flex items-center gap-2">
+        <i class="pi pi-user text-white text-lg"></i>
+        Profile Information
+      </h3>
+    </div>
+
+    <ul class="divide-y divide-gray-200 text-base">
+      <li class="px-6 py-4 flex items-center gap-2">
+        <i class="pi pi-user text-blue-600"></i>
+        <strong>Username:</strong> {{ userData.username }}
+      </li>
+      <li class="px-6 py-4 flex items-center gap-2">
+        <i class="pi pi-envelope text-green-600"></i>
+        <strong>Email:</strong> {{ userData.email }}
+      </li>
+      <li class="px-6 py-4 flex items-center gap-2">
+        <i class="pi pi-phone text-cyan-600"></i>
+        <strong>Phone:</strong> {{ userData.phone }}
+      </li>
+      <li class="px-6 py-4 flex items-center gap-2">
+        <i class="pi pi-book text-yellow-500"></i>
+        <strong>Enrolled Course:</strong> {{ userData.enrolledCourse }}
+      </li>
+      <li class="px-6 py-4 flex items-center gap-2">
+        <i class="pi pi-calendar text-red-500"></i>
+        <strong>Registration Date:</strong> {{ userData.registrationDate }}
+      </li>
+      <li class="px-6 py-4 flex items-center gap-2">
+        <i class="pi pi-check-circle text-green-600"></i>
+        <strong>Status:</strong> {{ userData.status }}
+      </li>
+    </ul>
+  </div>
+</div>
+
+}@else {
+<div class="text-center mt-10 text-gray-500">
+  <p class="flex items-center justify-center gap-2">
+    <i class="pi pi-exclamation-triangle text-yellow-500"></i>
+    No user data found.
+  </p>
+</div>
+}

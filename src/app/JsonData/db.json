@@ -1,0 +1,318 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "Web Development",
+      "description": "Learn the fundamentals of web development including HTML, CSS, and JavaScript.",
+      "duration": "3 months",
+      "price": 299.99,
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "title": "Graphic Design",
+      "description": "Master the art of graphic design using Adobe Photoshop and Illustrator.",
+      "duration": "2 months",
+      "price": 199.99,
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "title": "Mobile App Development",
+      "description": "Create stunning mobile applications for Android and iOS platforms.",
+      "duration": "4 months",
+      "price": 399.99,
+      "status": "Inactive"
+    },
+    {
+      "id": "4",
+      "title": "Python Programming",
+      "description": "Build a strong foundation in Python for data science and web development.",
+      "duration": "3 months",
+      "price": 249.99,
+      "status": "Active"
+    },
+    {
+      "id": "5",
+      "title": "Digital Marketing",
+      "description": "Learn SEO, content marketing, and social media strategies.",
+      "duration": "2 months",
+      "price": 179.99,
+      "status": "Active"
+    },
+    {
+      "id": "6",
+      "title": "Data Science",
+      "description": "Explore data analysis, machine learning, and statistical modeling.",
+      "duration": "6 months",
+      "price": 499.99,
+      "status": "Active"
+    },
+    {
+      "id": "7",
+      "title": "UI/UX Design",
+      "description": "Design intuitive user interfaces and engaging user experiences.",
+      "duration": "3 months",
+      "price": 269.99,
+      "status": "Active"
+    },
+    {
+      "id": "8",
+      "title": "React.js Development",
+      "description": "Master frontend development using the React.js library.",
+      "duration": "2.5 months",
+      "price": 289.99,
+      "status": "Active"
+    },
+    {
+      "id": "9",
+      "title": "Node.js Development",
+      "description": "Learn backend development using Node.js and Express.",
+      "duration": "2.5 months",
+      "price": 279.99,
+      "status": "Active"
+    },
+    {
+      "id": "10",
+      "title": "Full Stack Development",
+      "description": "Become a full-stack developer using MERN stack.",
+      "duration": "5 months",
+      "price": 549.99,
+      "status": "Inactive"
+    },
+    {
+      "id": "11",
+      "title": "Cloud Computing",
+      "description": "Understand AWS, Azure, and Google Cloud fundamentals.",
+      "duration": "4 months",
+      "price": 399.99,
+      "status": "Active"
+    },
+    {
+      "id": "12",
+      "title": "Cyber Security",
+      "description": "Learn ethical hacking and cybersecurity fundamentals.",
+      "duration": "3.5 months",
+      "price": 349.99,
+      "status": "Active"
+    },
+    {
+      "id": "13",
+      "title": "Database Management",
+      "description": "Master MySQL, MongoDB, and database design.",
+      "duration": "3 months",
+      "price": 259.99,
+      "status": "Active"
+    },
+    {
+      "id": "14",
+      "title": "Machine Learning",
+      "description": "Implement machine learning models and algorithms.",
+      "duration": "4.5 months",
+      "price": 459.99,
+      "status": "Inactive"
+    },
+    {
+      "id": "15",
+      "title": "Artificial Intelligence",
+      "description": "Dive into AI concepts and intelligent system design.",
+      "duration": "5 months",
+      "price": 499.99,
+      "status": "Active"
+    },
+    {
+      "id": "16",
+      "title": "DevOps Essentials",
+      "description": "Learn CI/CD, Docker, Jenkins, and infrastructure automation.",
+      "duration": "3 months",
+      "price": 319.99,
+      "status": "Active"
+    },
+    {
+      "id": "17",
+      "title": "Video Editing",
+      "description": "Edit professional videos using Adobe Premiere Pro and After Effects.",
+      "duration": "2 months",
+      "price": 189.99,
+      "status": "Active"
+    },
+    {
+      "id": "18",
+      "title": "WordPress Development",
+      "description": "Build dynamic websites using WordPress.",
+      "duration": "2.5 months",
+      "price": 229.99,
+      "status": "Active"
+    },
+    {
+      "id": "19",
+      "title": "E-commerce Development",
+      "description": "Create online stores with Shopify and WooCommerce.",
+      "duration": "3 months",
+      "price": 289.99,
+      "status": "Active"
+    },
+    {
+      "id": "20",
+      "title": "Freelancing & Upwork Mastery",
+      "description": "Learn how to start freelancing and succeed on Upwork.",
+      "duration": "1.5 months",
+      "price": 159.99,
+      "status": "Active"
+    }
+  ],
+ 
+  "assignment": [
+    {
+      "id": "1",
+      "title": "Angular Routing Basics",
+      "description": "Explain different routing methods in Angular and implement a sample app with routing.",
+      "dueDate": "2025-08-10",
+      "status": "pending",
+      "submissionUrl": null
+    },
+    {
+      "id": "2",
+      "title": "RxJS Observables in Angular",
+      "description": "Create a service in Angular that uses Observables to fetch mock data.",
+      "dueDate": "2025-08-15",
+      "status": "submitted",
+      "submissionUrl": "https://studentportal.com/submissions/ali/2"
+    },
+    {
+      "id": "3",
+      "title": "TypeScript Interfaces",
+      "description": "Define interfaces in TypeScript and use them in Angular components.",
+      "dueDate": "2025-08-12",
+      "status": "pending",
+      "submissionUrl": null
+    },
+    {
+      "id": "4",
+      "title": "Forms in Angular",
+      "description": "Implement both template-driven and reactive forms in Angular.",
+      "dueDate": "2025-08-20",
+      "status": "submitted",
+      "submissionUrl": "https://studentportal.com/submissions/fatima/4"
+    },
+    {
+      "id": "5",
+      "title": "Dependency Injection",
+      "description": "Demonstrate how dependency injection works in Angular with a simple service.",
+      "dueDate": "2025-08-18",
+      "status": "pending",
+      "submissionUrl": null
+    },
+    {
+      "id": "6",
+      "title": "Angular Pipes",
+      "description": "Create and use custom pipes in an Angular project.",
+      "dueDate": "2025-08-22",
+      "status": "pending",
+      "submissionUrl": null
+    },
+    {
+      "id": "7",
+      "title": "Component Communication",
+      "description": "Use Input and Output decorators to communicate between Angular components.",
+      "dueDate": "2025-08-24",
+      "status": "submitted",
+      "submissionUrl": "https://studentportal.com/submissions/ahmed/7"
+    },
+    {
+      "id": "8",
+      "title": "Angular Lifecycle Hooks",
+      "description": "Implement and explain ngOnInit, ngOnChanges, and other lifecycle hooks.",
+      "dueDate": "2025-08-26",
+      "status": "pending",
+      "submissionUrl": null
+    },
+    {
+      "id": "9",
+      "title": "HTTP Client in Angular",
+      "description": "Use HttpClientModule to fetch data from a public API.",
+      "dueDate": "2025-08-28",
+      "status": "submitted",
+      "submissionUrl": "https://studentportal.com/submissions/ali/9"
+    },
+    {
+      "id": "10",
+      "title": "Angular Guards",
+      "description": "Add route guards to restrict unauthorized access in an Angular app.",
+      "dueDate": "2025-08-30",
+      "status": "pending",
+      "submissionUrl": null
+    }
+  ],
+  "users": [
+    {
+      "id": "0to",
+      "username": "Ghulam Gous",
+      "email": "gous@gmail.com",
+      "password": "1234",
+      "phone": "+92-03456789098",
+      "enrolledCourse": "Machine Learning",
+      "registrationDate": "Fri Aug 08 2025",
+      "status": "Active"
+    },
+    {
+      "id": "k6f",
+      "username": "rizwan_435",
+      "email": "rizwan@gmial.com",
+      "password": "1234",
+      "phone": "+92-+923066592403",
+      "enrolledCourse": "Artifitial Intelligence",
+      "registrationDate": "Mon Aug 11 2025",
+      "status": "Inactive"
+    },
+    {
+      "id": "1ct",
+      "username": "MRizwan508",
+      "email": "mrizwan508@gmail.com",
+      "password": "1234",
+      "phone": "+92-3066592403",
+      "enrolledCourse": "Machine Learning",
+      "registrationDate": "Mon Aug 11 2025",
+      "status": "Active"
+    },
+    {
+      "id": "o6e",
+      "username": "Shoaib Aryan",
+      "email": "shoaib@gmail.com",
+      "password": "1234",
+      "phone": "+92-3018796564",
+      "enrolledCourse": "Backend Engineer",
+      "registrationDate": "2024-05-30",
+      "status": "Active"
+    },
+    {
+      "id": "453",
+      "username": "wali Jalali",
+      "email": "walijalali@gmail.com",
+      "password": "1234",
+      "phone": "+92-3124567890",
+      "enrolledCourse": "Business Development",
+      "registrationDate": "2023-06-29",
+      "status": "Inactive"
+    },
+    {
+      "id": "u6j",
+      "username": "Ahmad Jam",
+      "email": "jam@gmail.com",
+      "phone": "+92-03066592403",
+      "enrolledCourse": "Angular + Nest Js",
+      "registrationDate": "2024-08-01",
+      "status": "Active"
+    },
+    {
+      "id": "yff",
+      "username": "Jam Saleem",
+      "email": "jamsaleem@gmail.com",
+      "password": "1234",
+      "phone": "+92-03066592403",
+      "enrolledCourse": "Business Development",
+      "registrationDate": "2025-08-27",
+      "status": "Active"
+    }
+  ]
+}

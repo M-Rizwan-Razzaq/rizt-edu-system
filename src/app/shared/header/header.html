@@ -1,0 +1,72 @@
+<nav
+  class="flex flex-col md:flex-row justify-between items-center gap-4 p-4 bg-[#f8f8f8] shadow-sm"
+>
+  <!-- Logo and Title -->
+  <div class="flex justify-center items-center gap-2">
+    <img class="w-10 rounded-lg" src="/logo.jpeg" alt="Logo" />
+    <h2 class="text-xl md:text-2xl font-bold">Rizt EduTrack</h2>
+  </div>
+
+  <!-- Navigation Links -->
+  <ul
+    class="flex flex-col md:flex-row justify-center items-center list-none gap-4 md:gap-10 mt-4 md:mt-0"
+  >
+    <a
+      routerLinkActive="bg-[#0b2903] text-white"
+      [routerLinkActiveOptions]="{ exact: true }"
+      routerLink="/home"
+      class="transition-all hover:bg-[#0b2903] text-black hover:text-white px-3 py-2 rounded"
+    >
+      Home
+    </a>
+    <a
+      routerLinkActive="bg-[#0b2903] text-white"
+      [routerLinkActiveOptions]="{ exact: true }"
+      routerLink="/about"
+      class="transition-all hover:bg-[#0b2903] text-black hover:text-white px-3 py-2 rounded"
+    >
+      About
+    </a>
+    <a
+      routerLinkActive="bg-[#0b2903] text-white"
+      [routerLinkActiveOptions]="{ exact: true }"
+      routerLink="/service"
+      class="transition-all hover:bg-[#0b2903] text-black hover:text-white px-3 py-2 rounded"
+    >
+      Service
+    </a>
+    <a
+      routerLinkActive="bg-[#0b2903] text-white"
+      [routerLinkActiveOptions]="{ exact: true }"
+      routerLink="/context"
+      class="transition-all hover:bg-[#0b2903] text-black hover:text-white px-3 py-2 rounded"
+    >
+      Gallery
+    </a>
+  </ul>
+
+  <!-- User Profile -->
+  <div class="user-info text-right pr-4 py-2">
+    @if(userName){
+    <span class="text-sm md:text-base font-medium text-gray-700">
+      Welcome, {{ userName }}
+    </span>
+    }
+  </div>
+  <!-- Login and Signup -->
+  <!-- <div class="flex flex-col sm:flex-row gap-2 mt-4 md:mt-0">
+    <a
+      
+      routerLink="/login"
+      class="bg-[#008CBA] hover:bg-blue-800 text-white px-4 py-2 rounded-lg transition"
+    >
+      Login
+    </a>
+    <a 
+      routerLink="/register"
+      class="bg-[#04AA6D] hover:bg-green-800 text-white px-4 py-2 rounded-lg transition"
+    >
+      Sign Up
+    </a>
+  </div> -->
+</nav>
